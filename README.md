@@ -8,6 +8,23 @@ projects and also that anyone will be allowed to edited
 (and try to merge it with the main repo or keep the changes
 only for themself).
 
+## Quick start
+
+After install the CLI and set the configuration of
+the database via the *gadb.config.json* file, you can
+try to execute the following command:
+
+```bash
+gadb init
+```
+
+This command will create the *gadb* folder, wheres the 
+database is storaged splitted by files according of
+how the repository had been configurate this system.
+Also create the folder *gadb-local* that allow
+apply the changes in a sandbox. (also this file create or
+edit *.gitignore* file if it exists)
+
 ## Workflow
 
 The way that you can edtit the data is via commits,
